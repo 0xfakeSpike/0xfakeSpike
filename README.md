@@ -60,12 +60,6 @@ New long-form pieces go on [X](https://x.com/0xfakeSpike), mostly in Chinese, so
 - **Solana trading:** Owned the backend architecture, implementation, APIs, and initial production operation of a Solana trading product at a centralized exchange.
 - **Wallets and funds:** Worked on multi-chain wallet execution, key-custody migration, and cross-chain fund workflows.
 
-## Toolbox
-
-- **Backend:** Go, PostgreSQL, SQLite, Redis, Kafka, gRPC, WebSockets
-- **Web3:** Solana, Bitcoin, EVM, zk-rollups, AMMs, wallet infrastructure
-- **Agents:** MCP, durable execution, sandboxing (Seatbelt, cloud sandboxes), context management, human approval flows
-
 ## Open to work
 
 I'm interested in backend roles in:
