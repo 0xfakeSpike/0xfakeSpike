@@ -54,12 +54,6 @@ New long-form pieces go on [X](https://x.com/0xfakeSpike), mostly in Chinese, so
 | 2026-11-08 | 水在青天云在瓶：agent 的身首错位现象 | [X Article](https://x.com/0xfakeSpike/status/2119341398269083908) · [中文](https://0xfakespike.github.io/ollupi-docs/zh/articles/head-in-the-cloud) · [English](https://0xfakespike.github.io/ollupi-docs/articles/head-in-the-cloud) |
 | 2026-11-04 | Agent 的 C10K 时刻 | [X Article](https://x.com/0xfakeSpike/status/2117838116614725755) |
 
-Older posts on my archived blog, `0xfakespike.github.io`:
-
-- [AMM math, from CPMM to DLMM](https://0xfakespike.github.io/#/ammcpmmdlmm)
-- [Iceberg: a privacy swap built on ZK mixing](https://0xfakespike.github.io/#/iceberg-zkswap)
-- [Parsing of the AVM](https://0xfakespike.github.io/#/parsing-of-the-avm)
-
 ## Production experience
 
 - **zk-rollup:** Maintained the backend of [zkBNB](https://github.com/bnb-chain/zkbnb), including sequencing, deterministic state execution, proof orchestration, and BNB Chain settlement. I'm the project's second-largest contributor by commits.
